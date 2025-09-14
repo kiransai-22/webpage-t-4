@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Portfolio - Projects</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1>My Portfolio</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="projects.html">Projects</a>
+      <a href="products.html">Products</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section>
+      <h2>Projects</h2>
+      <p>Below are two interactive demos: a To-Do List (with localStorage) and a simple Note area.</p>
+      <div class="card">
+        <h3>To-Do List (persistent)</h3>
+        <div class="todo">
+          <input type="text" id="newTask" placeholder="New task">
+          <button id="addTaskBtn">Add</button>
+          <ul id="tasks"></ul>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Notes</h3>
+        <textarea id="noteText" placeholder="Write a quick note..."></textarea>
+        <button id="saveNoteBtn">Save Note</button>
+        <p>Saved note:</p>
+        <div id="savedNote"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2025 [Your Name].</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
